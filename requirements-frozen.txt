@@ -4,7 +4,7 @@ cffi==1.16.0
 charset-normalizer==3.3.2
 colorama==0.4.6
 cryptography==42.0.8
-deepdiff==7.0.1
+deepdiff==8.6.2
 Deprecated==1.2.14
 idna==3.7
 markdown-it-py==3.0.0
